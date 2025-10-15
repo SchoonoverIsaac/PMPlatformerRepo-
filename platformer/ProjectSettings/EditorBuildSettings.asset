@@ -8,4 +8,13 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/MainMenu.unity
+    guid: 93f24660e7b17f74088d59e091cab063
+  - enabled: 1
+    path: Assets/Scenes/platformer skillcheck.unity
+    guid: 32ee8e32de2771644b4470ef2be3c12d
+  - enabled: 1
+    path: Assets/win.unity
+    guid: 15f5486c1cf89014696d962a8935507a
   m_configObjects: {}
